@@ -1,0 +1,23 @@
+# Never commit model weights or caches
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Local LM Studio / Hugging Face state
+.lmstudio/
+.cache/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / local env
+.env
+.env.*
